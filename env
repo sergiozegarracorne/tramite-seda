@@ -1,0 +1,23 @@
+# === ATDC SEDAPAL ===
+ATDC_URL=http://atdc.atdc.com.atdc/atdc/
+ATDC_USER=atdc
+ATDC_PASS=atdc
+
+# === Servidor API ===
+PORT=3000
+
+# === Scheduler (formato cron) ===
+# Cada 30 minutos: */30 * * * *
+# Cada hora: 0 * * * *
+SCRAPE_INTERVAL=*/30 * * * *
+
+# === IA (gemini o openai) ===
+AI_PROVIDER=gemini
+AI_API_KEY=tu_api_key
+
+# === Configuración del usuario ===
+# Área/departamento del usuario para filtro de relevancia
+USER_AREA=tu_area
+USER_NOMBRE=SERGIO atdc atdc
+
+MAX_PAGINAS=10

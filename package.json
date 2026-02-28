@@ -1,0 +1,25 @@
+{
+  "name": "atdc-scraper",
+  "version": "1.0.0",
+  "description": "Scraper y API para el sistema ATDC de SEDAPAL - Trámite Documentario",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seguimiento": "node src/scraper/seguimiento.js"
+  },
+  "keywords": [
+    "sedapal",
+    "atdc",
+    "scraper",
+    "tramite"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.50.1"
+  }
+}
