@@ -1,4 +1,4 @@
-# ATDC SEDAPAL - Seguimiento de Documentos
+# ATDC ATDC - Seguimiento de Documentos
 
 Scraper automatizado para el sistema ATDC de SEDAPAL que extrae documentos derivados, rastrea la cadena de derivación y genera alertas cuando un documento se deriva a un usuario específico.
 
@@ -15,7 +15,7 @@ Edita el archivo `.env`:
 
 ```env
 # Credenciales ATDC
-ATDC_URL=http://atdc.sedapal.com.pe/atdc/
+ATDC_URL=http://atdc.ATDC.com.ATDC/ATDC/
 ATDC_USER=tu_usuario
 ATDC_PASS=tu_clave
 
@@ -26,7 +26,7 @@ PORT=3000
 SCRAPE_INTERVAL=*/30 * * * *
 
 # Alerta: nombre a buscar en columna "Derivado"
-USER_NOMBRE=SERGIO ZEGARRA CORNE
+USER_NOMBRE=SERGIO ATDC ATDC
 ```
 
 ## 📋 Uso
@@ -90,29 +90,4 @@ tramite/
 └── data/
     ├── seguimiento_derivados.txt  # Resultado en texto
     └── seguimiento_derivados.json # Resultado en JSON
-```
-
-## 📊 Ejemplo de salida
-
-```
-=========================================================
-SEGUIMIENTO DE DOCUMENTOS - ATDC SEDAPAL
-Consulta: 27/2/2026 2:42:05 p. m.
-Documentos procesados: 10
-=========================================================
-
-🚨🚨🚨 ALERTA: 1 DOCUMENTO(S) DERIVADOS A SERGIO ZEGARRA CORNE 🚨🚨🚨
-
-  ⚡ Reg.55881 | S/N | Exp.-
-     Remitente: CARLOS GONZALEZ
-     De: EQUIPO OPERACION Y MANT. REDES SURQUILLO
-     Para: EQUIPO OPERACION Y MANT. REDES SURQUILLO → SERGIO ZEGARRA CORNE
-
-=========================================================
-
-📄 Reg.23395 | CARTA 009-2026 CSSOL | Tipo: CARTA
-   Remitente: FARRO VAEZ MARCO ANDREE
-   Cadena de derivación:
-   [2] 27/02/2026 | De: RONALD KENNER,QUISPE YATACO → Para: ALVARO EFRAIN,CARDENAS CANALES
-   [1] 27/02/2026 | De: FARRO VAEZ MARCO ANDREE → Para: RONALD KENNER,QUISPE YATACO
 ```
