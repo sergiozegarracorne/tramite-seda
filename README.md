@@ -1,6 +1,6 @@
 # ATDC ATDC - Seguimiento de Documentos
 
-Scraper automatizado para el sistema ATDC de SEDAPAL que extrae documentos derivados, rastrea la cadena de derivación y genera alertas cuando un documento se deriva a un usuario específico.
+Scraper automatizado para el sistema ATDC de ATDC que extrae documentos derivados, rastrea la cadena de derivación y genera alertas cuando un documento se deriva a un usuario específico.
 
 ## 🚀 Instalación
 
